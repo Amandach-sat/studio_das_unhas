@@ -1,0 +1,214 @@
+.contatoSection {
+  padding: 5rem 6rem;
+  background-color: #fcf8f8;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3.5rem;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.cabecalho {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.subtitulo {
+  color: #c0607a;
+  font-style: italic;
+  font-size: 1.25rem;
+  margin: 0;
+}
+
+.titulo {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: #222;
+  margin: 0;
+  letter-spacing: 1px;
+}
+
+.titulo span {
+  color: #c0607a;
+}
+
+.subtexto {
+  color: #666;
+  font-size: 1.1rem;
+  margin: 0;
+}
+
+.conteudo {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  gap: 4rem;
+  width: 100%;
+  max-width: 1200px;
+}
+
+.esquerdaInfo {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.infoCards {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.infoCard {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  background-color: white;
+  padding: 1.25rem;
+  border-radius: 12px;
+  border: 1px solid #f9ecee;
+}
+
+.iconeBox {
+  color: #c0607a;
+  background-color: #fdf0f2;
+  padding: 0.6rem;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cardTexto {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.cardTexto h4 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #888;
+  margin: 0;
+  letter-spacing: 0.5px;
+}
+
+.cardTexto p {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #222;
+  margin: 0;
+}
+
+.horariosPanel {
+  background-color: #8a3c50;
+  color: white;
+  border-radius: 16px;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  box-shadow: 0 10px 25px rgba(138, 60, 80, 0.15);
+}
+
+.horariosHeader {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.horariosHeader h3 {
+  font-size: 1.25rem;
+  font-weight: bold;
+  margin: 0;
+}
+
+.horariosList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  font-size: 1.25rem;
+  opacity: 0.9;
+}
+
+.horariosItem {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+  padding-bottom: 0.4rem;
+}
+
+.direitaForm {
+  flex: 1.2;
+  background-color: white;
+  border: 1px solid #f9ecee;
+  border-radius: 20px;
+  padding: 2.5rem;
+  box-shadow: 0 5px 25px rgba(0,0,0,0.01);
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.formGroup input,
+.formGroup textarea {
+  border: 1px solid #e5d5d8;
+  border-radius: 8px;
+  padding: 0.8rem 1rem;
+  font-size: 1.25rem;
+  font-family: inherit;
+  color: #333;
+  outline: none;
+  background-color: #fdfafb;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.formGroup input:focus,
+.formGroup textarea:focus {
+  border-color: #c0607a;
+  box-shadow: 0 0 0 3px rgba(192, 96, 122, 0.1);
+}
+
+.btnEnviar {
+  background-color: #c0607a;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  padding: 0.9rem;
+  font-size: 1.25rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.1s;
+  text-align: center;
+  margin-top: 0.5rem;
+}
+
+.btnEnviar:hover {
+  background-color: #a04060;
+  transform: scale(1.02);
+}
+
+@media (max-width: 968px) {
+  .contatoSection {
+    padding: 3rem 2rem;
+  }
+
+  .conteudo {
+    flex-direction: column-reverse;
+    gap: 3rem;
+  }
+
+  .direitaForm {
+    padding: 1.5rem;
+  }
+}

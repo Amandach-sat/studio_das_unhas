@@ -1,0 +1,439 @@
+.modalOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(139, 34, 82, 0.4);
+  backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  animation: fadeInOverlay 0.3s ease-out;
+}
+
+@keyframes fadeInOverlay {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.modalContent {
+  background-color: #ffffff;
+  width: 90%;
+  max-width: 900px;
+  max-height: 90vh;
+  border-radius: 24px;
+  overflow-y: auto;
+  box-shadow: 0 20px 50px rgba(139, 34, 82, 0.15);
+  border: 1px solid #fceef0;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  animation: slideUp 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes slideUp {
+  from { transform: translateY(40px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+.closeBtn {
+  position: absolute;
+  top: 1.5rem;
+  right: 1.5rem;
+  background: none;
+  border: none;
+  color: #c0607a;
+  cursor: pointer;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.5rem;
+  border-radius: 50%;
+  transition: background-color 0.2s;
+}
+
+.closeBtn:hover {
+  background-color: #fdf0f2;
+}
+
+.modalBody {
+  padding: 3rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.tituloSecao {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.tituloSecao h2 {
+  font-size: 2.2rem;
+  color: #222;
+  margin: 0;
+}
+
+.tituloSecao h2 span {
+  color: #c0607a;
+}
+
+.tituloSecao p {
+  color: #888;
+  font-size: 1rem;
+  margin: 0;
+}
+.passosBar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 600px;
+  margin: 0 auto;
+  width: 100%;
+  position: relative;
+  padding: 0 1rem;
+}
+
+.passosBar::before {
+  content: '';
+  position: absolute;
+  top: 15px;
+  left: 2rem;
+  right: 2rem;
+  height: 2px;
+  background-color: #f2e2e6;
+  z-index: 1;
+}
+
+.passoItem {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  position: relative;
+  z-index: 2;
+  flex: 1;
+}
+
+.passoCirculo {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background-color: white;
+  border: 2px solid #e5d5d8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 1.25rem;
+  color: #888;
+  transition: all 0.3s ease;
+}
+
+.passoItemAtivo .passoCirculo {
+  background-color: #c0607a;
+  border-color: #c0607a;
+  color: white;
+  box-shadow: 0 0 0 4px rgba(192, 96, 122, 0.2);
+}
+
+.passoItemConcluido .passoCirculo {
+  background-color: #8b2252;
+  border-color: #8b2252;
+  color: white;
+}
+
+.passoLabel {
+  font-size: 1.25rem;
+  font-weight: bold;
+  color: #aaa;
+  letter-spacing: 0.5px;
+  text-align: center;
+  transition: color 0.3s ease;
+}
+
+.passoItemAtivo .passoLabel {
+  color: #c0607a;
+}
+
+.passoItemConcluido .passoLabel {
+  color: #8b2252;
+}
+
+
+.stepContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  animation: fadeIn 0.4s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.formGroup label {
+  font-size: 1.25rem;
+  font-weight: bold;
+  color: #555;
+}
+
+.formGroup select,
+.formGroup textarea,
+.formGroup input {
+  border: 1px solid #e5d5d8;
+  border-radius: 10px;
+  padding: 0.8rem 1rem;
+  font-size: 0.95rem;
+  font-family: inherit;
+  color: #333;
+  background-color: #fdfafb;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.formGroup select:focus,
+.formGroup textarea:focus,
+.formGroup input:focus {
+  border-color: #c0607a;
+}
+
+.dateTimeContainer {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 2rem;
+}
+
+.calendarioBox {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.calendarioHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: bold;
+  color: #222;
+}
+
+.calendarioGrid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 0.5rem;
+  text-align: center;
+}
+
+.diaSemana {
+  font-size: 1.25rem;
+  font-weight: bold;
+  color: #c0607a;
+  padding-bottom: 0.5rem;
+}
+
+.diaBotao {
+  background: none;
+  border: none;
+  border-radius: 8px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.25rem;
+  cursor: pointer;
+  transition: all 0.2s;
+  color: #333;
+}
+
+.diaBotao:hover:not(:disabled) {
+  background-color: #fdf0f2;
+  color: #c0607a;
+}
+
+.diaSelecionado {
+  background-color: #c0607a !important;
+  color: white !important;
+  font-weight: bold;
+}
+
+.diaBotao:disabled {
+  color: #ddd;
+  cursor: not-allowed;
+}
+
+.diaVazio {
+  visibility: hidden;
+}
+
+.horariosBox {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.horariosGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.8rem;
+}
+
+.horarioBotao {
+  background-color: white;
+  border: 1px solid #e5d5d8;
+  border-radius: 8px;
+  padding: 0.6rem;
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #333;
+  cursor: pointer;
+  transition: all 0.2s;
+  text-align: center;
+}
+
+.horarioBotao:hover {
+  border-color: #c0607a;
+  color: #c0607a;
+  background-color: #fdf0f2;
+}
+
+.horarioSelecionado {
+  background-color: #c0607a !important;
+  color: white !important;
+  border-color: #c0607a !important;
+}
+.botoesContainer {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 1.5rem;
+}
+
+.btnVoltar {
+  background: none;
+  border: 1px solid #c0607a;
+  color: #c0607a;
+  border-radius: 25px;
+  padding: 0.8rem 2rem;
+  font-size: 1.25rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.btnVoltar:hover {
+  background-color: #fdf0f2;
+}
+
+.btnProximo {
+  background-color: #c0607a;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  padding: 0.8rem 2.5rem;
+  font-size: 1.25rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.1s;
+  margin-left: auto;
+}
+
+.btnProximo:hover {
+  background-color: #a04060;
+  transform: scale(1.02);
+}
+
+.btnConfirmar {
+  background-color: #8b2252;
+}
+
+.btnConfirmar:hover {
+  background-color: #701b41;
+}
+
+.confirmacaoContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 1.5rem;
+  padding: 2rem 0;
+  animation: scaleUp 0.4s ease;
+}
+
+@keyframes scaleUp {
+  from { transform: scale(0.95); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+.iconeSucesso {
+  color: #c0607a;
+  background-color: #fdf0f2;
+  padding: 1.5rem;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 0.5rem;
+}
+
+.tituloObrigado {
+  font-size: 2.5rem;
+  font-family: serif;
+  color: #8b2252;
+  margin: 0;
+}
+
+.subtituloObrigado {
+  font-size: 1.25rem;
+  font-weight: bold;
+  color: #222;
+  margin: 0;
+}
+
+.textoObrigado {
+  font-size: 1.25rem;
+  color: #666;
+  max-width: 450px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.btnConcluir {
+  background-color: #c0607a;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  padding: 0.8rem 2.5rem;
+  font-size: 1.25rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btnConcluir:hover {
+  background-color: #a04060;
+  transform: scale(1.05);
+}
+
+@media (max-width: 768px) {
+  .modalBody {
+    padding: 1.5rem;
+  }
+  
+  .dateTimeContainer {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+}

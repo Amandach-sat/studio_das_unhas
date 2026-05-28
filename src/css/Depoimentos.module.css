@@ -1,0 +1,158 @@
+.depoimentosSection {
+  padding: 5rem 6rem;
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3.5rem;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.cabecalho {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.subtitulo {
+  color: #c0607a;
+  font-style: italic;
+  font-size: 1.25rem;
+  margin: 0;
+}
+
+.titulo {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: #222;
+  margin: 0;
+  letter-spacing: 1px;
+}
+
+.titulo span {
+  color: #c0607a;
+}
+
+.subtexto {
+  color: #666;
+  font-size: 1.1rem;
+  margin: 0;
+}
+
+.gridDepoimentos {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  width: 100%;
+  max-width: 1200px;
+}
+
+.cardDepoimento {
+  background-color: #fdfafb;
+  border: 1px solid #fceef1;
+  border-radius: 16px;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  position: relative;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.01);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.cardDepoimento:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(192, 96, 122, 0.08);
+}
+
+.aspas {
+  font-size: 4rem;
+  color: #c0607a;
+  opacity: 0.15;
+  font-family: serif;
+  position: absolute;
+  top: 0.5rem;
+  left: 1.5rem;
+  line-height: 1;
+}
+
+.textoDepoimento {
+  font-size: 1.25rem;
+  color: #555;
+  line-height: 1.6;
+  margin: 0;
+  position: relative;
+  z-index: 1;
+}
+
+.estrelas {
+  display: flex;
+  gap: 0.2rem;
+  color: #ffb800;
+}
+
+.autor {
+  font-size: 1.25rem;
+  font-weight: bold;
+  color: #222;
+  margin: 0;
+}
+
+.bannerCTA {
+  width: 100%;
+  max-width: 1200px;
+  background-color: #c0607a;
+  border-radius: 16px;
+  padding: 1.8rem 3rem;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  box-sizing: border-box;
+  color: white;
+  box-shadow: 0 10px 30px rgba(192, 96, 122, 0.15);
+  margin-top: 1rem;
+}
+
+.textoCTA {
+  font-size: 1.25rem;
+  font-weight: bold;
+  margin: 0;
+}
+
+.btnAgendarCTA {
+  background-color: white;
+  color: #c0607a;
+  border: none;
+  border-radius: 25px;
+  padding: 0.75rem 2rem;
+  font-size: 1.25rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s, background-color 0.2s;
+}
+
+.btnAgendarCTA:hover {
+  background-color: #fdf0f2;
+  transform: scale(1.05);
+}
+
+@media (max-width: 968px) {
+  .depoimentosSection {
+    padding: 3rem 2rem;
+  }
+
+  .gridDepoimentos {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .bannerCTA {
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1.5rem;
+    text-align: center;
+  }
+}

@@ -1,0 +1,179 @@
+.sobreSection {
+  padding: 5rem 6rem;
+  background-color: #fcf8f8;
+  display: flex;
+  flex-direction: column;
+  gap: 4rem;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.conteudoPrincipal {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  gap: 4rem;
+}
+
+.esquerda {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  max-width: 50%;
+}
+
+.subtitulo {
+  color: #c0607a;
+  font-style: italic;
+  font-size: 1.2rem;
+  margin: 0;
+}
+
+.titulo {
+  font-size: 2.8rem;
+  font-weight: 800;
+  color: #222;
+  line-height: 1.2;
+  margin: 0;
+}
+
+.titulo span {
+  color: #c0607a;
+}
+
+.descricao {
+  color: #555;
+  font-size: 1.25rem;
+  line-height: 1.7;
+  margin: 0;
+}
+
+.valores {
+  display: flex;
+  flex-direction: row;
+  gap: 1.5rem;
+  margin-top: 1rem;
+}
+
+.valorItem {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  flex: 1;
+}
+
+.valorIcone {
+  width: 50px;
+  height: 50px;
+  background-color: #fdf0f3;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #c0607a;
+  font-size: 1.25rem;
+  box-shadow: 0 4px 10px rgba(192, 96, 122, 0.05);
+}
+
+.valorItem span {
+  font-size: 1.25rem;
+  font-weight: bold;
+  color: #333;
+}
+
+.btnHistoria {
+  align-self: flex-start;
+  background-color: #c0607a;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  padding: 0.8rem 1.8rem;
+  font-size: 1.25rem;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 1rem;
+  transition: background-color 0.2s, transform 0.1s;
+}
+
+.btnHistoria:hover {
+  background-color: #a04060;
+  transform: scale(1.05);
+}
+
+.direita {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  position: relative;
+}
+
+.imagemArqueada {
+  width: 100%;
+  max-width: 420px;
+  height: 480px;
+  object-fit: cover;
+  border-top-left-radius: 210px;
+  border-top-right-radius: 210px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+}
+
+.missaoVisao {
+  display: flex;
+  flex-direction: row;
+  gap: 3rem;
+  margin-top: 2rem;
+  padding-top: 3rem;
+  border-top: 1px solid #f2e2e6;
+}
+
+.boxInfo {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  background-color: white;
+  padding: 2rem;
+  border-radius: 16px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.02);
+  border: 1px solid #f9ecee;
+}
+
+.boxInfo h3 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #c0607a;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.boxInfo p {
+  color: #666;
+  font-size: 1.25rem;
+  line-height: 1.6;
+  margin: 0;
+}
+
+@media (max-width: 968px) {
+  .sobreSection {
+    padding: 3rem 2rem;
+  }
+  
+  .conteudoPrincipal {
+    flex-direction: column;
+    gap: 3rem;
+  }
+  
+  .esquerda {
+    max-width: 100%;
+  }
+  
+  .missaoVisao {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+}
